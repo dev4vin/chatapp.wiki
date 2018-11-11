@@ -149,7 +149,7 @@ class Chatroom extends Component {
 
         this.setState({
             chats: this.state.chats.concat([{
-                username: "Kevin Hsu",
+                username: "Peter Vincent",
                 content: <p>{ReactDOM.findDOMNode(this.refs.msg).value}</p>,
                 img: "http://i.imgur.com/Tj5DGiO.jpg",
             }])
